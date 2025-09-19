@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --cream:#F9E8D5;
+  --ink:#1F2328;
+  --brand:#E55F2D;
+}
+
+html,body{ @apply bg-cream text-ink; }
+
+.btn-primary{ @apply inline-flex items-center rounded-xl bg-[#F0783C] text-white px-5 py-3 font-semibold shadow-soft hover:brightness-105 transition; }
+.btn-link{ @apply inline-flex items-center font-semibold text-[#C5312D] hover:underline; }
+.input{ @apply w-full rounded-xl border border-ink/15 bg-white/70 px-4 py-3 outline-none focus:ring-2 focus:ring-[#F0783C]/30; }
+.card{ @apply rounded-2xl border border-ink/10 bg-white/70 p-6 shadow-soft; }
+.card-title{ @apply font-semibold text-2xl mb-2; }
+.card-body{ @apply text-ink/80; }
+.shadow-soft{ box-shadow: 0 8px 30px rgba(0,0,0,.07); }
